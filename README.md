@@ -31,6 +31,44 @@ Meu objetivo é continuar evoluindo como desenvolvedor, aprimorando minhas habil
 
 ---
 
+## 📂 Projetos em destaque
+
+### 🎉 [Party Time](https://github.com/GuilhermeLeal07/Party-Time)
+
+Aplicação Full Stack para gerenciamento de festas e serviços, desenvolvida inicialmente durante um curso e posteriormente modificada e aprimorada. Permite cadastrar, visualizar, editar e excluir festas e serviços, além de gerenciar orçamentos.
+
+**Tecnologias utilizadas**
+- **Front-end:** React, JavaScript, Vite, React Router, Axios e React Toastify.
+- **Back-end:** Node.js e Express.
+- **Banco de dados:** MongoDB e Mongoose.
+- **Estilização:** CSS3.
+
+**Destaques:** Reformulação da interface e do CSS, melhorias na estrutura do Back-end e integração entre Front-end e Back-end.
+
+**Deploy:** Vercel (Front-end) | Render (Back-end).
+
+🔗 [Acessar repositório](https://github.com/GuilhermeLeal07/Party-Time)
+
+---
+
+### 🧠 [Memories](https://github.com/GuilhermeLeal07/memories)
+
+Aplicação Full Stack no formato de mural de memórias, permitindo publicar imagens, compartilhar descrições e interagir por meio de comentários. O projeto partiu de uma estrutura inicial de curso, que foi amplamente modificada e aprimorada até chegar à versão atual.
+
+**Tecnologias utilizadas**
+- **Front-end:** React, JavaScript, Vite, React Router, Axios e React Toastify.
+- **Back-end:** Node.js, Express e Multer.
+- **Banco de dados:** MongoDB e Mongoose.
+- **Estilização:** CSS3.
+
+**Destaques:** Reconstrução e aprimoramento significativo do Front-end, reformulação da identidade visual, paleta de cores, tipografia e responsividade, além de melhorias no Back-end, nas rotas e na integração com a API.
+
+**Deploy:** Front-end na Vercel.
+
+🔗 [Acessar repositório](https://github.com/GuilhermeLeal07/memories)
+
+---
+
 ## 💻 Tecnologias
 
 **🌐 Front-end**
