@@ -1,5 +1,5 @@
-<h1 align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=4000&pause=500&color=DCDCDC&center=true&vCenter=true&width=435&lines=Guilherme+Leal" alt="Typing SVG" /></a>  
+ <h1 align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=4000&pause=500&color=DCDCDC&center=true&vCenter=true&width=435&lines=Guilherme+Leal" alt="Typing SVG" /></a>
 </h1>
 
 <p align="center">
@@ -11,20 +11,23 @@
 
 ## 👋 Sobre mim
 
-Sou estudante de Ciência da Computação e direciono meus estudos para o desenvolvimento Front-end, construindo uma base sólida em HTML, CSS, JavaScript e React.
+Sou estudante de Ciência da Computação e direciono meus estudos para o desenvolvimento de software, com conhecimentos em Front-end e Back-end.
 
-Acredito que a melhor forma de aprender é colocando a teoria em prática. Por isso, utilizo este GitHub para compartilhar minha evolução, documentar projetos e desenvolver soluções que reforçam meus conhecimentos.
+Tenho experiência prática com HTML, CSS, JavaScript, React e TypeScript, além de conhecimentos em Node.js, Express e MongoDB.
 
-Meu objetivo é evoluir constantemente como desenvolvedor e, futuramente, atuar também no desenvolvimento Full Stack.
+Acredito que a melhor forma de aprender é colocando a teoria em prática. Por isso, utilizo este GitHub para compartilhar minha evolução, documentar meus estudos e desenvolver projetos que consolidam meus conhecimentos.
+
+Meu objetivo é continuar evoluindo como desenvolvedor, aprimorando minhas habilidades e construindo uma base sólida para atuar como desenvolvedor Full Stack.
 
 ---
 
 ## 🚀 Atualmente
 
-- 📚 Estudando React
-- 💻 Desenvolvendo projetos para fortalecer minha base em Front-end
-- 📖 Aprimorando boas práticas de desenvolvimento e organização de código
-- 🎯 Construindo um portfólio sólido através de projetos práticos
+- 📚 Aprofundando meus conhecimentos em TypeScript e desenvolvimento Back-end
+- 💻 Desenvolvendo projetos com React, Express e MongoDB
+- 🔧 Aprimorando a integração entre Front-end, Back-end e APIs REST
+- 📖 Estudando boas práticas, organização e qualidade de código
+- 🎯 Construindo um portfólio através de projetos práticos
 
 ---
 
@@ -33,30 +36,37 @@ Meu objetivo é evoluir constantemente como desenvolvedor e, futuramente, atuar 
 **🌐 Front-end**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,typescript" />
 </p>
 
-**🐍 Linguagens**
+**⚙️ Back-end**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,py,c" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 **🗄️ Banco de Dados**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres" />  
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres" />
+</p>
+
+**🐍 Outras Linguagens**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,c" />
 </p>
 
 **🛠️ Ferramentas**
 
 <p>
-   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vite,npm" />
 </p>
 
 ---
 
 ## 📊 Estatísticas
+
 <div align="center">
   <a href="https://git.io/streak-stats"><img src="./streak.svg" alt="GitHub Streak" /></a>
 </div>
@@ -74,7 +84,6 @@ Meu objetivo é evoluir constantemente como desenvolvedor e, futuramente, atuar 
 ---
 
 <div align="center">
-<p>Aprender todos os dias, construir com consistência, evoluir a cada projeto.</p>
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:E0FFFF,50:22D3EE,100:0891B2&section=footer" width="100%"/>
+  <p>Aprender todos os dias, construir com consistência, evoluir a cada projeto.</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:E0FFFF,50:22D3EE,100:0891B2&section=footer" width="100%"/>
 </div>
